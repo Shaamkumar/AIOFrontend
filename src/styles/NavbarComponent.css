@@ -1,0 +1,104 @@
+.navbar-wrapper {
+  background-color: #1a1a2e;
+  padding: 0.6rem 1rem;
+}
+
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  width: 80px;
+  cursor: pointer;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.navbar-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #aa3bff;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.navbar-welcome {
+  color: #e0e0e0;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.navbar-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: none;
+}
+
+.navbar-btn-primary {
+  background: #863bff;
+  color: #fff;
+}
+
+.navbar-btn-primary:hover {
+  background: #7028e0;
+}
+
+.navbar-btn-outline {
+  background: transparent;
+  color: #863bff;
+  border: 2px solid #863bff;
+}
+
+.navbar-btn-outline:hover {
+  background: rgba(134, 59, 255, 0.1);
+}
+
+.navbar-btn-admin {
+  padding: 0.4rem 0.8rem;
+  border: 2px solid #ff6b35;
+  background: transparent;
+  color: #ff6b35;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.navbar-btn-admin:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.navbar-btn-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.4rem;
+  border-radius: 50%;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-btn-icon:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
